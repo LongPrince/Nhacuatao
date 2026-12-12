@@ -1,0 +1,24 @@
+WEB Nhaccuatao
+Admin
++Tổng quan: Thống kê tiền theo (ngày,tháng,năm)
+       Biểu đồ thống kê GOI_VIP 
++Quản lý Hóa đơn: 
+  -Hiển thị hóa đơn (STT,mã khách hàng,tên khách hàng, ngày đặt,gói mua,ngày hết hạn,thành tiền,trạng thái,thao tác "Xác nhận GOI_VIP khách hàng or Hủy")
+ Lưu ý: khi khách hàng mua GOI_VIP thì ở trạng thái 0,chỉ khi admin xác nhận thì trạng thái mới 1.
++Quản lý Nhạc:
+-Thống kê số lượng nhạc 
+-Hiển thị danh sách số lượng Nhạc 
+    -Thời lượng,nghệ sĩ,thể loại
+    -Thao tác (chỉnh sửa,xóa)
+    -Thêm nhạc mới 
++Quản lý Thể loại:
+ -Thống kê số lượng thể loại
+ -Hiển thị danh sách thể loại
+    -Thao tác (Chỉnh sửa,xóa)
+    -Thêm thể loại
++Quản lý người dùng
+ -Thống kê số lượng người dùng
+ -Hiển thị TK người dùng
+    -Thao tác xóa người dùng.
+
+Giao diện
